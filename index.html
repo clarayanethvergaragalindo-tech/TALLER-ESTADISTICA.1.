@@ -1,0 +1,968 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.36">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="CLARA YANETH VERGARA GALINDO">
+
+<title>FUNDAMENTOS DE LA ESTADISTICA</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="index_files/libs/clipboard/clipboard.min.js"></script>
+<script src="index_files/libs/quarto-html/quarto.js" type="module"></script>
+<script src="index_files/libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="index_files/libs/quarto-html/popper.min.js"></script>
+<script src="index_files/libs/quarto-html/tippy.umd.min.js"></script>
+<script src="index_files/libs/quarto-html/anchor.min.js"></script>
+<link href="index_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="index_files/libs/quarto-html/quarto-syntax-highlighting-845c23b38eaddc0f92fda52bfe77a8c8.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="index_files/libs/bootstrap/bootstrap.min.js"></script>
+<link href="index_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="index_files/libs/bootstrap/bootstrap-a56826f2bab9e7f220a59ef70d6a3ebd.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+
+
+</head>
+
+<body class="quarto-light">
+
+<div id="quarto-content" class="page-columns page-rows-contents page-layout-article">
+<div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+  <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#portada" id="toc-portada" class="nav-link active" data-scroll-target="#portada">🧾 Portada</a></li>
+  <li><a href="#historia-de-la-estadística" id="toc-historia-de-la-estadística" class="nav-link" data-scroll-target="#historia-de-la-estadística">📊 Historia de la Estadística</a>
+  <ul class="collapse">
+  <li><a href="#línea-de-tiempo" id="toc-línea-de-tiempo" class="nav-link" data-scroll-target="#línea-de-tiempo">📅 Línea de tiempo</a></li>
+  </ul></li>
+  <li><a href="#conceptos-fundamentales" id="toc-conceptos-fundamentales" class="nav-link" data-scroll-target="#conceptos-fundamentales">📘 Conceptos Fundamentales</a>
+  <ul class="collapse">
+  <li><a href="#estadística-descriptiva" id="toc-estadística-descriptiva" class="nav-link" data-scroll-target="#estadística-descriptiva">Estadística descriptiva</a></li>
+  <li><a href="#estadística-inferencial" id="toc-estadística-inferencial" class="nav-link" data-scroll-target="#estadística-inferencial">Estadística inferencial</a></li>
+  <li><a href="#población" id="toc-población" class="nav-link" data-scroll-target="#población">Población</a></li>
+  <li><a href="#muestra" id="toc-muestra" class="nav-link" data-scroll-target="#muestra">Muestra</a></li>
+  <li><a href="#parámetro" id="toc-parámetro" class="nav-link" data-scroll-target="#parámetro">Parámetro</a></li>
+  <li><a href="#estadístico" id="toc-estadístico" class="nav-link" data-scroll-target="#estadístico">Estadístico</a></li>
+  <li><a href="#muestreo" id="toc-muestreo" class="nav-link" data-scroll-target="#muestreo">Muestreo</a></li>
+  <li><a href="#sesgo" id="toc-sesgo" class="nav-link" data-scroll-target="#sesgo">Sesgo</a></li>
+  </ul></li>
+  <li><a href="#variables" id="toc-variables" class="nav-link" data-scroll-target="#variables">📊 Variables</a>
+  <ul class="collapse">
+  <li><a href="#concepto" id="toc-concepto" class="nav-link" data-scroll-target="#concepto">Concepto</a></li>
+  <li><a href="#tabla" id="toc-tabla" class="nav-link" data-scroll-target="#tabla">Tabla</a></li>
+  </ul></li>
+  <li><a href="#aplicaciones" id="toc-aplicaciones" class="nav-link" data-scroll-target="#aplicaciones">🏛 Aplicaciones</a>
+  <ul class="collapse">
+  <li><a href="#indicadores-de-gestión" id="toc-indicadores-de-gestión" class="nav-link" data-scroll-target="#indicadores-de-gestión">Indicadores de gestión</a></li>
+  <li><a href="#políticas-públicas" id="toc-políticas-públicas" class="nav-link" data-scroll-target="#políticas-públicas">Políticas públicas</a></li>
+  <li><a href="#pobreza" id="toc-pobreza" class="nav-link" data-scroll-target="#pobreza">Pobreza</a></li>
+  <li><a href="#salud-y-educación" id="toc-salud-y-educación" class="nav-link" data-scroll-target="#salud-y-educación">Salud y educación</a></li>
+  </ul></li>
+  <li><a href="#conclusión" id="toc-conclusión" class="nav-link" data-scroll-target="#conclusión">✅ Conclusión</a></li>
+  <li><a href="#referencias" id="toc-referencias" class="nav-link" data-scroll-target="#referencias">📚 Referencias</a></li>
+  <li><a href="#portada-1" id="toc-portada-1" class="nav-link" data-scroll-target="#portada-1">🧾 Portada</a></li>
+  <li><a href="#historia-de-la-estadística-1" id="toc-historia-de-la-estadística-1" class="nav-link" data-scroll-target="#historia-de-la-estadística-1">📊 Historia de la Estadística</a>
+  <ul class="collapse">
+  <li><a href="#línea-de-tiempo-1" id="toc-línea-de-tiempo-1" class="nav-link" data-scroll-target="#línea-de-tiempo-1">📅 Línea de tiempo</a></li>
+  </ul></li>
+  <li><a href="#conceptos-fundamentales-de-la-estadística" id="toc-conceptos-fundamentales-de-la-estadística" class="nav-link" data-scroll-target="#conceptos-fundamentales-de-la-estadística">📘 Conceptos Fundamentales de la Estadística</a>
+  <ul class="collapse">
+  <li><a href="#estadística-descriptiva-1" id="toc-estadística-descriptiva-1" class="nav-link" data-scroll-target="#estadística-descriptiva-1">Estadística descriptiva</a></li>
+  <li><a href="#estadística-inferencial-1" id="toc-estadística-inferencial-1" class="nav-link" data-scroll-target="#estadística-inferencial-1">Estadística inferencial</a></li>
+  <li><a href="#población-1" id="toc-población-1" class="nav-link" data-scroll-target="#población-1">Población</a></li>
+  <li><a href="#muestra-1" id="toc-muestra-1" class="nav-link" data-scroll-target="#muestra-1">Muestra</a></li>
+  <li><a href="#parámetro-1" id="toc-parámetro-1" class="nav-link" data-scroll-target="#parámetro-1">Parámetro</a></li>
+  <li><a href="#estadístico-1" id="toc-estadístico-1" class="nav-link" data-scroll-target="#estadístico-1">Estadístico</a></li>
+  <li><a href="#muestreo-1" id="toc-muestreo-1" class="nav-link" data-scroll-target="#muestreo-1">Muestreo</a></li>
+  <li><a href="#sesgo-1" id="toc-sesgo-1" class="nav-link" data-scroll-target="#sesgo-1">Sesgo</a></li>
+  </ul></li>
+  <li><a href="#variables-estadísticas" id="toc-variables-estadísticas" class="nav-link" data-scroll-target="#variables-estadísticas">📊 Variables Estadísticas</a>
+  <ul class="collapse">
+  <li><a href="#concepto-de-variable" id="toc-concepto-de-variable" class="nav-link" data-scroll-target="#concepto-de-variable">Concepto de variable</a></li>
+  <li><a href="#clasificación-y-tabla" id="toc-clasificación-y-tabla" class="nav-link" data-scroll-target="#clasificación-y-tabla">Clasificación y tabla</a></li>
+  </ul></li>
+  <li><a href="#aplicaciones-en-la-administración-pública" id="toc-aplicaciones-en-la-administración-pública" class="nav-link" data-scroll-target="#aplicaciones-en-la-administración-pública">🏛 Aplicaciones en la Administración Pública</a>
+  <ul class="collapse">
+  <li><a href="#indicadores-de-gestión-1" id="toc-indicadores-de-gestión-1" class="nav-link" data-scroll-target="#indicadores-de-gestión-1">Indicadores de gestión</a></li>
+  <li><a href="#evaluación-de-políticas-públicas" id="toc-evaluación-de-políticas-públicas" class="nav-link" data-scroll-target="#evaluación-de-políticas-públicas">Evaluación de políticas públicas</a></li>
+  <li><a href="#análisis-de-pobreza" id="toc-análisis-de-pobreza" class="nav-link" data-scroll-target="#análisis-de-pobreza">Análisis de pobreza</a></li>
+  <li><a href="#cobertura-en-salud-o-educación" id="toc-cobertura-en-salud-o-educación" class="nav-link" data-scroll-target="#cobertura-en-salud-o-educación">Cobertura en salud o educación</a></li>
+  </ul></li>
+  <li><a href="#conclusión-1" id="toc-conclusión-1" class="nav-link" data-scroll-target="#conclusión-1">✅ Conclusión</a></li>
+  <li><a href="#referencias-1" id="toc-referencias-1" class="nav-link" data-scroll-target="#referencias-1">📚 Referencias</a></li>
+  </ul>
+</nav>
+</div>
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">FUNDAMENTOS DE LA ESTADISTICA</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>CLARA YANETH VERGARA GALINDO </p>
+          </div>
+  </div>
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="portada" class="level1">
+<h1>🧾 Portada</h1>
+<p><strong>Asignatura:</strong> Estadística<br>
+<strong>Estudiante:</strong> Clara Yaneth Vergara Galindo<br>
+<strong>Docente:</strong> Dagoberto Salgado Horta<br>
+<strong>Fecha:</strong> Mayo 2026</p>
+<hr>
+</section>
+<section id="historia-de-la-estadística" class="level1">
+<h1>📊 Historia de la Estadística</h1>
+<p>La estadística tiene su origen en las civilizaciones antiguas…</p>
+<hr>
+<section id="línea-de-tiempo" class="level2">
+<h2 class="anchored" data-anchor-id="línea-de-tiempo">📅 Línea de tiempo</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Período</th>
+<th>Acontecimiento</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Antigüedad</td>
+<td>Censos en Egipto, Babilonia y Roma</td>
+</tr>
+<tr class="even">
+<td>Edad Media</td>
+<td>Uso limitado de datos</td>
+</tr>
+<tr class="odd">
+<td>Siglo XVII</td>
+<td>Nace la probabilidad</td>
+</tr>
+<tr class="even">
+<td>Siglo XIX</td>
+<td>Formalización de la estadística</td>
+</tr>
+<tr class="odd">
+<td>Actualidad</td>
+<td>Uso en ciencia, economía y gobierno</td>
+</tr>
+</tbody>
+</table>
+<hr>
+</section>
+</section>
+<section id="conceptos-fundamentales" class="level1">
+<h1>📘 Conceptos Fundamentales</h1>
+<section id="estadística-descriptiva" class="level2">
+<h2 class="anchored" data-anchor-id="estadística-descriptiva">Estadística descriptiva</h2>
+<p>Se encarga de recolectar, organizar y presentar datos.</p>
+<p><strong>Ejemplo:</strong><br>
+La alcaldía presenta un informe sobre ciudadanos atendidos.</p>
+<hr>
+</section>
+<section id="estadística-inferencial" class="level2">
+<h2 class="anchored" data-anchor-id="estadística-inferencial">Estadística inferencial</h2>
+<p>Permite sacar conclusiones a partir de una muestra.</p>
+<p><strong>Ejemplo:</strong><br>
+Encuesta de satisfacción ciudadana.</p>
+<hr>
+</section>
+<section id="población" class="level2">
+<h2 class="anchored" data-anchor-id="población">Población</h2>
+<p>Todos los habitantes de un municipio.</p>
+<hr>
+</section>
+<section id="muestra" class="level2">
+<h2 class="anchored" data-anchor-id="muestra">Muestra</h2>
+<p>100 ciudadanos encuestados.</p>
+<hr>
+</section>
+<section id="parámetro" class="level2">
+<h2 class="anchored" data-anchor-id="parámetro">Parámetro</h2>
+<p>Promedio real de ingresos.</p>
+<hr>
+</section>
+<section id="estadístico" class="level2">
+<h2 class="anchored" data-anchor-id="estadístico">Estadístico</h2>
+<p>Promedio de la muestra.</p>
+<hr>
+</section>
+<section id="muestreo" class="level2">
+<h2 class="anchored" data-anchor-id="muestreo">Muestreo</h2>
+<p>Selección de ciudadanos al azar.</p>
+<hr>
+</section>
+<section id="sesgo" class="level2">
+<h2 class="anchored" data-anchor-id="sesgo">Sesgo</h2>
+<p>Encuestar solo personas ricas.</p>
+<hr>
+</section>
+</section>
+<section id="variables" class="level1">
+<h1>📊 Variables</h1>
+<section id="concepto" class="level2">
+<h2 class="anchored" data-anchor-id="concepto">Concepto</h2>
+<p>Una variable es una característica que cambia.</p>
+<hr>
+</section>
+<section id="tabla" class="level2">
+<h2 class="anchored" data-anchor-id="tabla">Tabla</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 14%">
+<col style="width: 10%">
+<col style="width: 21%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Variable</th>
+<th>Tipo</th>
+<th>Naturaleza</th>
+<th>Escala</th>
+<th>Ejemplo</th>
+<th>Justificación</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Género</td>
+<td>Cualitativa</td>
+<td>Nominal</td>
+<td>Nominal</td>
+<td>Ciudadanos</td>
+<td>No tiene orden</td>
+</tr>
+<tr class="even">
+<td>Nivel educativo</td>
+<td>Cualitativa</td>
+<td>Ordinal</td>
+<td>Ordinal</td>
+<td>Estudios</td>
+<td>Tiene orden</td>
+</tr>
+<tr class="odd">
+<td>Número de hijos</td>
+<td>Cuantitativa</td>
+<td>Discreta</td>
+<td>Razón</td>
+<td>Cantidad</td>
+<td>Enteros</td>
+</tr>
+<tr class="even">
+<td>Ingresos</td>
+<td>Cuantitativa</td>
+<td>Continua</td>
+<td>Razón</td>
+<td>Salario</td>
+<td>Numérico</td>
+</tr>
+</tbody>
+</table>
+<hr>
+</section>
+</section>
+<section id="aplicaciones" class="level1">
+<h1>🏛 Aplicaciones</h1>
+<section id="indicadores-de-gestión" class="level2">
+<h2 class="anchored" data-anchor-id="indicadores-de-gestión">Indicadores de gestión</h2>
+<p>Medir atención en hospitales.</p>
+</section>
+<section id="políticas-públicas" class="level2">
+<h2 class="anchored" data-anchor-id="políticas-públicas">Políticas públicas</h2>
+<p>Evaluar subsidios.</p>
+</section>
+<section id="pobreza" class="level2">
+<h2 class="anchored" data-anchor-id="pobreza">Pobreza</h2>
+<p>Medir condiciones económicas.</p>
+</section>
+<section id="salud-y-educación" class="level2">
+<h2 class="anchored" data-anchor-id="salud-y-educación">Salud y educación</h2>
+<p>Cobertura de servicios.</p>
+<hr>
+</section>
+</section>
+<section id="conclusión" class="level1">
+<h1>✅ Conclusión</h1>
+<p>La estadística permite tomar decisiones informadas en el sector público.</p>
+<hr>
+</section>
+<section id="referencias" class="level1">
+<h1>📚 Referencias</h1>
+<ul>
+<li>DANE<br>
+</li>
+<li>CEPAL<br>
+</li>
+<li>Triola<br>
+</li>
+<li><h2 id="hernández-sampieri" class="anchored" data-anchor-id="referencias">Hernández Sampieri</h2></li>
+</ul>
+</section>
+<section id="portada-1" class="level1">
+<h1>🧾 Portada</h1>
+<p><strong>Asignatura:</strong> Estadística<br>
+<strong>Estudiante:</strong> CLARA YANETH VERGARA GALINDO<br>
+<strong>Docente:</strong> Dagoberto Salgado Horta<br>
+<strong>Fecha:</strong> MAYO 2026</p>
+<hr>
+</section>
+<section id="historia-de-la-estadística-1" class="level1">
+<h1>📊 Historia de la Estadística</h1>
+<p>La estadística tiene su origen en las civilizaciones antiguas, donde se utilizaba para registrar información relacionada con la población, los impuestos y los recursos del Estado.</p>
+<p>En el antiguo Egipto y Babilonia se realizaban censos poblacionales, mientras que en Roma se llevaban registros administrativos con fines políticos y militares. Durante la Edad Media, la recopilación de datos fue limitada, pero en la Edad Moderna la estadística comenzó a tomar forma como disciplina científica.</p>
+<p>En el siglo XVII, con el desarrollo de la teoría de la probabilidad, la estadística evolucionó significativamente. En la actualidad, es una herramienta fundamental para la toma de decisiones en diferentes áreas, especialmente en la administración pública.</p>
+<hr>
+<section id="línea-de-tiempo-1" class="level2">
+<h2 class="anchored" data-anchor-id="línea-de-tiempo-1">📅 Línea de tiempo</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Período</th>
+<th>Acontecimiento</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Antigüedad</td>
+<td>Censos en Egipto, Babilonia y Roma</td>
+</tr>
+<tr class="even">
+<td>Edad Media</td>
+<td>Uso limitado de datos</td>
+</tr>
+<tr class="odd">
+<td>Siglo XVII</td>
+<td>Nace la probabilidad</td>
+</tr>
+<tr class="even">
+<td>Siglo XIX</td>
+<td>Formalización de la estadística</td>
+</tr>
+<tr class="odd">
+<td>Actualidad</td>
+<td>Uso en ciencia, economía y gobierno</td>
+</tr>
+</tbody>
+</table>
+<hr>
+</section>
+</section>
+<section id="conceptos-fundamentales-de-la-estadística" class="level1">
+<h1>📘 Conceptos Fundamentales de la Estadística</h1>
+<section id="estadística-descriptiva-1" class="level2">
+<h2 class="anchored" data-anchor-id="estadística-descriptiva-1">Estadística descriptiva</h2>
+<p>Se encarga de recolectar, organizar y presentar datos.</p>
+<p><strong>Ejemplo:</strong><br>
+La alcaldía presenta un informe sobre el número de ciudadanos atendidos en un hospital.</p>
+<hr>
+</section>
+<section id="estadística-inferencial-1" class="level2">
+<h2 class="anchored" data-anchor-id="estadística-inferencial-1">Estadística inferencial</h2>
+<p>Permite sacar conclusiones a partir de una muestra.</p>
+<p><strong>Ejemplo:</strong><br>
+Se analiza una muestra de ciudadanos para estimar el nivel de satisfacción de toda la población.</p>
+<hr>
+</section>
+<section id="población-1" class="level2">
+<h2 class="anchored" data-anchor-id="población-1">Población</h2>
+<p>Conjunto total de elementos de estudio.</p>
+<p><strong>Ejemplo:</strong><br>
+Todos los habitantes de un municipio.</p>
+<hr>
+</section>
+<section id="muestra-1" class="level2">
+<h2 class="anchored" data-anchor-id="muestra-1">Muestra</h2>
+<p>Subconjunto de la población.</p>
+<p><strong>Ejemplo:</strong><br>
+100 ciudadanos encuestados.</p>
+<hr>
+</section>
+<section id="parámetro-1" class="level2">
+<h2 class="anchored" data-anchor-id="parámetro-1">Parámetro</h2>
+<p>Medida de la población.</p>
+<p><strong>Ejemplo:</strong><br>
+Promedio real de ingresos de todos los ciudadanos.</p>
+<hr>
+</section>
+<section id="estadístico-1" class="level2">
+<h2 class="anchored" data-anchor-id="estadístico-1">Estadístico</h2>
+<p>Medida obtenida de la muestra.</p>
+<p><strong>Ejemplo:</strong><br>
+Promedio de ingresos de los encuestados.</p>
+<hr>
+</section>
+<section id="muestreo-1" class="level2">
+<h2 class="anchored" data-anchor-id="muestreo-1">Muestreo</h2>
+<p>Proceso de selección de la muestra.</p>
+<p><strong>Ejemplo:</strong><br>
+Elegir ciudadanos al azar para una encuesta.</p>
+<hr>
+</section>
+<section id="sesgo-1" class="level2">
+<h2 class="anchored" data-anchor-id="sesgo-1">Sesgo</h2>
+<p>Error en la recolección de datos.</p>
+<p><strong>Ejemplo:</strong><br>
+Encuestar solo personas de una zona rica.</p>
+<hr>
+</section>
+</section>
+<section id="variables-estadísticas" class="level1">
+<h1>📊 Variables Estadísticas</h1>
+<section id="concepto-de-variable" class="level2">
+<h2 class="anchored" data-anchor-id="concepto-de-variable">Concepto de variable</h2>
+<p>Una variable es una característica que puede tomar diferentes valores dentro de un estudio.</p>
+<hr>
+</section>
+<section id="clasificación-y-tabla" class="level2">
+<h2 class="anchored" data-anchor-id="clasificación-y-tabla">Clasificación y tabla</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 18%">
+<col style="width: 16%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Variable</th>
+<th>Tipo</th>
+<th>Naturaleza</th>
+<th>Escala</th>
+<th>Ejemplo en administración pública</th>
+<th>Justificación</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Género</td>
+<td>Cualitativa</td>
+<td>Nominal</td>
+<td>Nominal</td>
+<td>Clasificación de ciudadanos</td>
+<td>No tiene orden</td>
+</tr>
+<tr class="even">
+<td>Nivel educativo</td>
+<td>Cualitativa</td>
+<td>Ordinal</td>
+<td>Ordinal</td>
+<td>Nivel de estudios</td>
+<td>Tiene orden</td>
+</tr>
+<tr class="odd">
+<td>Número de hijos</td>
+<td>Cuantitativa</td>
+<td>Discreta</td>
+<td>Razón</td>
+<td>Cantidad de hijos por familia</td>
+<td>Valores enteros</td>
+</tr>
+<tr class="even">
+<td>Ingresos</td>
+<td>Cuantitativa</td>
+<td>Continua</td>
+<td>Razón</td>
+<td>Salario mensual</td>
+<td>Valores numéricos</td>
+</tr>
+</tbody>
+</table>
+<hr>
+</section>
+</section>
+<section id="aplicaciones-en-la-administración-pública" class="level1">
+<h1>🏛 Aplicaciones en la Administración Pública</h1>
+<p>La estadística es fundamental para la toma de decisiones en el sector público.</p>
+<section id="indicadores-de-gestión-1" class="level2">
+<h2 class="anchored" data-anchor-id="indicadores-de-gestión-1">Indicadores de gestión</h2>
+<p>Permiten medir el desempeño de entidades públicas.</p>
+<p><strong>Ejemplo:</strong><br>
+Número de personas atendidas en un hospital.</p>
+<hr>
+</section>
+<section id="evaluación-de-políticas-públicas" class="level2">
+<h2 class="anchored" data-anchor-id="evaluación-de-políticas-públicas">Evaluación de políticas públicas</h2>
+<p>Analiza el impacto de programas gubernamentales.</p>
+<p><strong>Ejemplo:</strong><br>
+Medir si un subsidio reduce la pobreza.</p>
+<hr>
+</section>
+<section id="análisis-de-pobreza" class="level2">
+<h2 class="anchored" data-anchor-id="análisis-de-pobreza">Análisis de pobreza</h2>
+<p>Permite identificar condiciones socioeconómicas.</p>
+<p><strong>Ejemplo:</strong><br>
+Índice de pobreza en una región.</p>
+<hr>
+</section>
+<section id="cobertura-en-salud-o-educación" class="level2">
+<h2 class="anchored" data-anchor-id="cobertura-en-salud-o-educación">Cobertura en salud o educación</h2>
+<p>Evalúa acceso a servicios básicos.</p>
+<p><strong>Ejemplo:</strong><br>
+Porcentaje de niños escolarizados.</p>
+<hr>
+</section>
+</section>
+<section id="conclusión-1" class="level1">
+<h1>✅ Conclusión</h1>
+<p>La estadística es una herramienta clave para analizar información y tomar decisiones informadas en la administración pública. Su correcta aplicación permite mejorar la calidad de vida de la población mediante políticas basadas en datos reales.</p>
+<hr>
+</section>
+<section id="referencias-1" class="level1">
+<h1>📚 Referencias</h1>
+<ul>
+<li>Triola, M. (Estadística)</li>
+<li>Hernández Sampieri (Metodología)</li>
+<li>DANE (Colombia)</li>
+<li>CEPAL</li>
+</ul>
+</section>
+
+</main>
+<!-- /main column -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

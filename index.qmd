@@ -1,0 +1,309 @@
+---
+title: "FUNDAMENTOS DE LA ESTADISTICA"
+author: "CLARA YANETH VERGARA GALINDO"
+format:
+  html:
+    toc: true
+    theme: lux
+editor: visual
+---
+
+# 🧾 Portada
+
+**Asignatura:** Estadística  
+**Estudiante:** Clara Yaneth Vergara Galindo  
+**Docente:** Dagoberto Salgado Horta  
+**Fecha:** Mayo 2026  
+
+---
+
+# 📊 Historia de la Estadística
+
+La estadística tiene su origen en las civilizaciones antiguas...
+
+---
+
+## 📅 Línea de tiempo
+
+| Período | Acontecimiento |
+|--------|--------------|
+| Antigüedad | Censos en Egipto, Babilonia y Roma |
+| Edad Media | Uso limitado de datos |
+| Siglo XVII | Nace la probabilidad |
+| Siglo XIX | Formalización de la estadística |
+| Actualidad | Uso en ciencia, economía y gobierno |
+
+---
+
+# 📘 Conceptos Fundamentales
+
+## Estadística descriptiva
+Se encarga de recolectar, organizar y presentar datos.
+
+**Ejemplo:**  
+La alcaldía presenta un informe sobre ciudadanos atendidos.
+
+---
+
+## Estadística inferencial
+Permite sacar conclusiones a partir de una muestra.
+
+**Ejemplo:**  
+Encuesta de satisfacción ciudadana.
+
+---
+
+## Población
+Todos los habitantes de un municipio.
+
+---
+
+## Muestra
+100 ciudadanos encuestados.
+
+---
+
+## Parámetro
+Promedio real de ingresos.
+
+---
+
+## Estadístico
+Promedio de la muestra.
+
+---
+
+## Muestreo
+Selección de ciudadanos al azar.
+
+---
+
+## Sesgo
+Encuestar solo personas ricas.
+
+---
+
+# 📊 Variables
+
+## Concepto
+Una variable es una característica que cambia.
+
+---
+
+## Tabla
+
+| Variable | Tipo | Naturaleza | Escala | Ejemplo | Justificación |
+|--------|------|------------|--------|--------|--------------|
+| Género | Cualitativa | Nominal | Nominal | Ciudadanos | No tiene orden |
+| Nivel educativo | Cualitativa | Ordinal | Ordinal | Estudios | Tiene orden |
+| Número de hijos | Cuantitativa | Discreta | Razón | Cantidad | Enteros |
+| Ingresos | Cuantitativa | Continua | Razón | Salario | Numérico |
+
+---
+
+# 🏛 Aplicaciones
+
+## Indicadores de gestión
+Medir atención en hospitales.
+
+## Políticas públicas
+Evaluar subsidios.
+
+## Pobreza
+Medir condiciones económicas.
+
+## Salud y educación
+Cobertura de servicios.
+
+---
+
+# ✅ Conclusión
+
+La estadística permite tomar decisiones informadas en el sector público.
+
+---
+
+# 📚 Referencias
+
+- DANE  
+- CEPAL  
+- Triola  
+- Hernández Sampieri  
+---
+
+# 🧾 Portada
+
+**Asignatura:** Estadística\
+**Estudiante:** CLARA YANETH VERGARA GALINDO\
+**Docente:** Dagoberto Salgado Horta\
+**Fecha:** MAYO 2026
+
+------------------------------------------------------------------------
+
+# 📊 Historia de la Estadística
+
+La estadística tiene su origen en las civilizaciones antiguas, donde se utilizaba para registrar información relacionada con la población, los impuestos y los recursos del Estado.
+
+En el antiguo Egipto y Babilonia se realizaban censos poblacionales, mientras que en Roma se llevaban registros administrativos con fines políticos y militares. Durante la Edad Media, la recopilación de datos fue limitada, pero en la Edad Moderna la estadística comenzó a tomar forma como disciplina científica.
+
+En el siglo XVII, con el desarrollo de la teoría de la probabilidad, la estadística evolucionó significativamente. En la actualidad, es una herramienta fundamental para la toma de decisiones en diferentes áreas, especialmente en la administración pública.
+
+------------------------------------------------------------------------
+
+## 📅 Línea de tiempo
+
+| Período    | Acontecimiento                      |
+|------------|-------------------------------------|
+| Antigüedad | Censos en Egipto, Babilonia y Roma  |
+| Edad Media | Uso limitado de datos               |
+| Siglo XVII | Nace la probabilidad                |
+| Siglo XIX  | Formalización de la estadística     |
+| Actualidad | Uso en ciencia, economía y gobierno |
+
+------------------------------------------------------------------------
+
+# 📘 Conceptos Fundamentales de la Estadística
+
+## Estadística descriptiva
+
+Se encarga de recolectar, organizar y presentar datos.
+
+**Ejemplo:**\
+La alcaldía presenta un informe sobre el número de ciudadanos atendidos en un hospital.
+
+------------------------------------------------------------------------
+
+## Estadística inferencial
+
+Permite sacar conclusiones a partir de una muestra.
+
+**Ejemplo:**\
+Se analiza una muestra de ciudadanos para estimar el nivel de satisfacción de toda la población.
+
+------------------------------------------------------------------------
+
+## Población
+
+Conjunto total de elementos de estudio.
+
+**Ejemplo:**\
+Todos los habitantes de un municipio.
+
+------------------------------------------------------------------------
+
+## Muestra
+
+Subconjunto de la población.
+
+**Ejemplo:**\
+100 ciudadanos encuestados.
+
+------------------------------------------------------------------------
+
+## Parámetro
+
+Medida de la población.
+
+**Ejemplo:**\
+Promedio real de ingresos de todos los ciudadanos.
+
+------------------------------------------------------------------------
+
+## Estadístico
+
+Medida obtenida de la muestra.
+
+**Ejemplo:**\
+Promedio de ingresos de los encuestados.
+
+------------------------------------------------------------------------
+
+## Muestreo
+
+Proceso de selección de la muestra.
+
+**Ejemplo:**\
+Elegir ciudadanos al azar para una encuesta.
+
+------------------------------------------------------------------------
+
+## Sesgo
+
+Error en la recolección de datos.
+
+**Ejemplo:**\
+Encuestar solo personas de una zona rica.
+
+------------------------------------------------------------------------
+
+# 📊 Variables Estadísticas
+
+## Concepto de variable
+
+Una variable es una característica que puede tomar diferentes valores dentro de un estudio.
+
+------------------------------------------------------------------------
+
+## Clasificación y tabla
+
+| Variable | Tipo | Naturaleza | Escala | Ejemplo en administración pública | Justificación |
+|------------|------------|------------|------------|--------------|------------|
+| Género | Cualitativa | Nominal | Nominal | Clasificación de ciudadanos | No tiene orden |
+| Nivel educativo | Cualitativa | Ordinal | Ordinal | Nivel de estudios | Tiene orden |
+| Número de hijos | Cuantitativa | Discreta | Razón | Cantidad de hijos por familia | Valores enteros |
+| Ingresos | Cuantitativa | Continua | Razón | Salario mensual | Valores numéricos |
+
+------------------------------------------------------------------------
+
+# 🏛 Aplicaciones en la Administración Pública
+
+La estadística es fundamental para la toma de decisiones en el sector público.
+
+## Indicadores de gestión
+
+Permiten medir el desempeño de entidades públicas.
+
+**Ejemplo:**\
+Número de personas atendidas en un hospital.
+
+------------------------------------------------------------------------
+
+## Evaluación de políticas públicas
+
+Analiza el impacto de programas gubernamentales.
+
+**Ejemplo:**\
+Medir si un subsidio reduce la pobreza.
+
+------------------------------------------------------------------------
+
+## Análisis de pobreza
+
+Permite identificar condiciones socioeconómicas.
+
+**Ejemplo:**\
+Índice de pobreza en una región.
+
+------------------------------------------------------------------------
+
+## Cobertura en salud o educación
+
+Evalúa acceso a servicios básicos.
+
+**Ejemplo:**\
+Porcentaje de niños escolarizados.
+
+------------------------------------------------------------------------
+
+# ✅ Conclusión
+
+La estadística es una herramienta clave para analizar información y tomar decisiones informadas en la administración pública. Su correcta aplicación permite mejorar la calidad de vida de la población mediante políticas basadas en datos reales.
+
+------------------------------------------------------------------------
+
+# 📚 Referencias
+
+- Triola, M. (Estadística)
+- Hernández Sampieri (Metodología)
+- DANE (Colombia)
+- CEPAL
